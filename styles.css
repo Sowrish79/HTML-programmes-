@@ -1,0 +1,22 @@
+
+#ID-selector{
+    color: red;
+}
+h2{
+    color:green;
+}
+.class-selector{
+    color: purple;
+}
+input[type="email"] {
+    border: solid blue;
+}
+input[type="text"] {
+    border:  solid green;
+}
+input[type="password"] {
+    border:solid red;
+}
+button:hover{
+    background-color:rgb(43, 226, 226);
+}

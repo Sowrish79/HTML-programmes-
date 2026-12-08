@@ -1,0 +1,11 @@
+"use strict";
+let StudentName = "Sowrish";
+let StudentAge = 17;
+let iPassed = false;
+let StudentMarks = 90;
+let StudentGrade = "A+";
+console.log("Student Name : " + StudentName);
+console.log("Student Age : " + StudentAge);
+console.log("PASSED :" + iPassed);
+console.log("Marks :" + StudentMarks);
+console.log("Grade :" + StudentGrade);

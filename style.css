@@ -1,0 +1,83 @@
+
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cc44b6;
+    color: #2091a7;
+}
+
+/* 3. Class Selector */
+.container {
+    width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: rgb(206, 35, 72);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 4. ID Selector */
+#main-title {
+    text-align: center;
+    color: #173b67;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+/* 5. Group Selector */
+h1, p {
+    font-family: Arial, sans-serif;
+}
+
+/* Class Selector */
+.description {
+    text-align: center;
+    color: #b9be19;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* Element Selector */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* Group Selector */
+th, td {
+    border: 1px solid #0aa04e;
+    padding: 14px;
+}
+
+/* Element Selector */
+th {
+    background-color: #173b67;
+    color: rgb(175, 19, 19);
+}
+
+/* Pseudo-class Selector */
+tr:nth-child(even) {
+    background-color: #1364c1;
+}
+
+/* Pseudo-class Selector */
+tr:hover {
+    background-color: #3ef1b9;
+}
+
+/* Class Selector */
+.footer {
+    text-align: right;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #173b67;
+}
+  
